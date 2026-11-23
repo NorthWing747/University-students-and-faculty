@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: university-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-university_crud}
+      POSTGRES_USER: ${POSTGRES_USER:-university1}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-university1}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: university-app
+    depends_on:
+      postgres:
+        condition: service_healthy   # ждём, пока БД станет готовой
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-university_crud}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-university1}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-university1}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+      SPRING_JPA_PROPERTIES_HIBERNATE_DIALECT: org.hibernate.dialect.PostgreSQLDialect
+    ports:
+      - "8080:8080"
+
+volumes:
+  postgres-data:
