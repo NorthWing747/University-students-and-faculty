@@ -1,8 +1,8 @@
-#Mon Nov 23 11:21:30 MSK 2026
+#Sat Nov 28 16:09:51 MSK 2026
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\UniversityApplication.java=1795082096794
-C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\DisciplineController.java=1795175896514
-C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\StudentController.java=1795080266634
-C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\TeacherController.java=1795080240292
+C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\DisciplineController.java=1795866932364
+C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\StudentController.java=1795865829218
+C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\controller\\TeacherController.java=1795865829215
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\dto\\request\\DisciplineRequestDto.java=1795080288894
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\dto\\request\\StudentRequestDto.java=1795080426902
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\dto\\request\\TeacherRequestDto.java=1795080352328
@@ -27,6 +27,6 @@ C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\service\\TeacherService.java=1795080765853
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\service\\impl\\DisciplineServiceImpl.java=1795175896501
 C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\service\\impl\\StudentServiceImpl.java=1795080820830
-C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\service\\impl\\TeacherServiceImpl.java=1795080782603
+C\:\\University-students-and-faculty\\src\\main\\java\\com\\example\\university\\service\\impl\\TeacherServiceImpl.java=1795870583248
 C\:\\University-students-and-faculty\\src\\test\\java\\com\\example\\university\\service\\StudentServiceImplTest.java=1795104739153
 configuration*?=AEC43FF1E020CE505E1B516AD2FD721D093A795B
